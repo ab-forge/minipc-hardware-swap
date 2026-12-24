@@ -1,0 +1,2 @@
+# Keep raw phone camera dump untracked (curated/EXIF-cleaned images live directly in pics/)
+pics/drive-download-*/
